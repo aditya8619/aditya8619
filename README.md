@@ -11,7 +11,7 @@ I'm a **B.Tech Computer Science and Engineering** undergraduate at **XIM Univers
 
 ### 🚀 Featured Project
 
-#### **[SOC Assistant](https://github.com/aditya8619](https://github.com/aditya8619/soc-assistant)**
+#### **[SOC Assistant](https://github.com/aditya8619/soc-assistant)**
 > Multi-source security log ingestion and hybrid threat detection dashboard built to assist SOC analysts during alert triage and investigation.
 - **Multi-Source Ingestion:** Normalizes and parses logs across 6 distinct telemetry sources.
 - **Hybrid Detection Engine:** Combines rule-based signature detection with machine learning anomaly/attack classification.
