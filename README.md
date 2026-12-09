@@ -5,7 +5,7 @@ I'm a **B.Tech Computer Science and Engineering** undergraduate at **XIM Univers
 - 🛡️ **Featured Project:** Building a **SOC Assistant** that ingests logs from 6 distinct sources and detects attacks using integrated rule-based and machine learning models.
 - 🎓 **Education:** B.Tech in CSE, XIM University (CGPA: 8.00/10.00)
 - 📜 **Certifications:** Fortinet Certified Associate (FCA) | Cisco Ethical Hacker | Cisco Junior Cybersecurity Analyst | ISC2 CC (Course Conclusion)
-- 📫 **Reach me at:** [adityadgp1947@outlook.com](mailto:adityadgp1947@outlook.com) | [LinkedIn]((https://www.linkedin.com/in/aditya-raj-mishra-901296320/))
+- 📫 **Reach me at:** [adityadgp1947@outlook.com](mailto:adityadgp1947@outlook.com) | [LinkedIn]([https://www.linkedin.com/in/aditya-raj-mishra-901296320/])
 
 ---
 
